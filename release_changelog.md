@@ -1,10 +1,10 @@
-# EverLight v1.0.0 (Minecraft 26.3) リリースノート / Release Notes
+# EverLight v1.0.0 (Minecraft 26.4.1) リリースノート / Release Notes
 
 ---
 
 ## 🇯🇵 日本語
 
-Minecraft **26.3** 向け **EverLight** v1.0.0 へようこそ！
+Minecraft **26.4.1** 向け **EverLight** v1.0.0 へようこそ！
 
 ### ✨ 主な機能・ハイライト
 
@@ -19,15 +19,15 @@ Minecraft **26.3** 向け **EverLight** v1.0.0 へようこそ！
 - 💾 **設定の自動永続化**: 変更した設定は `config/mc_ever_light.properties` へ自動保存されます。
 
 ### 📦 動作環境
-- **Minecraft バージョン**: 26.3
+- **Minecraft バージョン**: 26.4.1
 - **Java バージョン**: 25+
-- **対応 Mod Loader**: NeoForge (26.3.0+), Fabric (0.19.3+)
+- **対応 Mod Loader**: NeoForge (26.4.1+), Fabric (0.20.1+)
 
 ---
 
 ## 🇬🇧 English
 
-Welcome to the release of **EverLight** for Minecraft **26.3**!
+Welcome to the release of **EverLight** for Minecraft **26.4.1**!
 
 ### ✨ Highlights & Features
 
@@ -42,6 +42,6 @@ Welcome to the release of **EverLight** for Minecraft **26.3**!
 - 💾 **Persistent Configuration**: Settings are saved automatically to `config/mc_ever_light.properties`.
 
 ### 📦 Supported Environment
-- **Minecraft Version**: 26.3
+- **Minecraft Version**: 26.4.1
 - **Java Version**: 25+
-- **Loaders**: NeoForge (26.3.0+), Fabric (0.19.3+)
+- **Loaders**: NeoForge (26.4.1+), Fabric (0.20.1+)

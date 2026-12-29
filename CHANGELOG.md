@@ -8,6 +8,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.0-mc26.4.1] - 2026-12-29
+
+### 🇯🇵 日本語
+- Minecraft **26.4.1** への対応（Fabric Loader 0.20.1 / Fabric Loom 1.20.2 / NeoForge 26.4.1.7-beta / ModDevGradle 2.0.152）。
+- `neoforge.mods.toml` から非推奨の `logoFile` プロパティを削除し、`iconFile` に一本化。
+
+### 🇬🇧 English
+- Added support for Minecraft **26.4.1** (Fabric Loader 0.20.1 / Fabric Loom 1.20.2 / NeoForge 26.4.1.7-beta / ModDevGradle 2.0.152).
+- Removed deprecated `logoFile` property from `neoforge.mods.toml` in favor of `iconFile`.
+
+---
+
 ## [1.0.0-mc26.3] - 2026-11-01
 
 ### 🇯🇵 日本語
