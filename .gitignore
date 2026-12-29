@@ -25,3 +25,6 @@ logs/
 .DS_Store
 Thumbs.db
 _tmp/
+
+# Agent skills symlink
+.agents
